@@ -1,0 +1,7 @@
+pandas
+numpy
+scikit-learn
+plotly
+streamlit
+matplotlib
+tensorflow   # only needed to retrain the LSTM/GRU models in the notebook

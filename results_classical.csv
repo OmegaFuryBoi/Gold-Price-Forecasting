@@ -1,0 +1,12 @@
+model,RMSE,MAE,R2
+Naive baseline (tomorrow = today),389.3803,282.8146,0.9905
+Linear Regression (without seasonal),387.1804,279.3529,0.9906
+Linear Regression (with seasonal),388.4263,280.7629,0.9905
+Polynomial Regression (without seasonal),388.6202,282.153,0.9905
+Polynomial Regression (with seasonal),386.7117,281.9327,0.9906
+Decision Tree (without seasonal),388.6398,281.8919,0.9905
+Decision Tree (with seasonal),389.6536,282.383,0.9905
+KNN (without seasonal),406.2543,296.9916,0.9897
+KNN (with seasonal),403.3361,294.8867,0.9898
+SVR (without seasonal),393.6862,287.3111,0.9903
+SVR (with seasonal),393.4123,285.9618,0.9903
